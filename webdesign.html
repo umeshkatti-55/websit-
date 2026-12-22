@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Website</title>
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+body {
+    background: #f5f7fa;
+    color: #222;
+}
+header {
+    background: #101d35;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo {
+    color: #00d4ff;
+    font-size: 26px;
+    font-weight: bold;
+}
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 22px;
+}
+nav a:hover {
+    color: #00d4ff;
+}
+.hero {
+    min-height: 85vh;
+    background: linear-gradient(
+        rgba(0,0,0,.65),
+        rgba(0,0,0,.65)
+    ), url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSaDC4BvLWQD_qRh5HGm7oN8HYXieBPBb21g1NKhRqK58hMKLun-htuhcQ&s=10');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 30px;
+}
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+.hero p {
+    font-size: 19px;
+}
+.btn {
+    background: #00d4ff;
+    color: #101d35;
+    padding: 14px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 25px;
+    font-weight: bold;
+}
+section {
+    padding: 70px 10%;
+    text-align: center;
+}
+.title {
+    color: #101d35;
+    font-size: 35px;
+    margin-bottom: 35px;
+}
+.about p {
+    max-width: 750px;
+    margin: auto;
+    line-height: 1.8;
+    color: #555;
+}
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.card {
+    background: white;
+    padding: 30px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 3px 15px #ddd;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card h3 {
+    color: #007bba;
+    margin-bottom: 15px;
+}
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.gallery img {
+    width: 280px;
+    height:300px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.contact {
+    background: #eaf1f8;
+}
+.contact form {
+    max-width: 500px;
+    margin: auto;
+}
+.contact input,
+.contact textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.contact button {
+    padding: 13px 30px;
+    background: #101d35;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+footer {
+    background: #101d35;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+@media(max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    nav a {
+        margin: 7px;
+        display: inline-block;
+    }
+    .hero h1 {
+        font-size: 35px;
+    }
+}
+.umesh{
+   font-style: italic;
+}
+.guru{
+   font-style: italic;
+}
+.patil{
+   font-style: italic;
+}
+.darshan{
+   font-style: italic;
+}
+</style>
+</head>
+<body>
+<header>
+    <div class="logo">NEXTGEN TECH <br>
+        ACADEMY
+    </div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+<!-- HOME SECTION -->
+<div class="hero" id="home">
+    <h1>Crack your goal with KLE's top educators</h1>
+    <p>Creative thinking | Modern education| Better Future</p>
+    <a href="#about" class="btn">Explore More</a>
+</div>
+<!-- ABOUT SECTION -->
+<section class="about" id="about">
+    <h2 class="title">About Us</h2>
+    <p>
+       NextGen Tech Academy is a modern education platform focused
+        on providing quality technology-based learning. We offer courses in Java, Python, Web
+         Development, Artificial Intelligence and Full Stack Development. Our goal is to develop 
+         students' technical skills through practical training and real-world projects. We help learners
+          build confidence and prepare for successful careers in the IT industry.
+    </p>
+</section>
+<!-- SERVICES SECTION -->
+<section id="services">
+    <h2 class="title">Our Courses</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>Beautiful and modern website designs.</p>
+        </div>
+        <div class="card">
+            <h3>Web Development</h3>
+            <p>Professional and responsive websites.</p>
+        </div>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Grow your business online.</p>
+        </div>
+    </div>
+</section>
+<!-- GALLERY SECTION -->
+<section id="gallery">
+    <h2 class="title">Our Mentors</h2>
+    <div class="gallery">
+       <div class="umesh"><img src="uk.jpeg" alt="Comkspace"><h2>Prof.UMESH</h2></div>
+
+        <div class="patil"> <img src="pt.jpeg" alt="Technology workspace"><h2>Prof.MANJU</h2></div>
+
+       <div class="darshan"> <img src="dr.jpeg" alt="Office interior"><h2>Prof.DARSHAN</h2></div>
+
+       <div class="guru"> <img src="gd.jpeg" alt="Technology workspace"><h2>Prof.GURURAJ</h2></div>
+    </div>
+</section>
+<!-- CONTACT SECTION -->
+<section class="contact" id="contact">
+    <h2 class="title">Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <input type="tel" placeholder="Your Phone" required>
+        <textarea rows="5" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</section>
+<footer>
+    <p>© 2026 Next gen Academy  | All Rights Reserved</p>
+</footer>
+<script>
+function submitForm(event) {
+    event.preventDefault();
+    alert("Thank you! Your message has been submitted.");
+    event.target.reset();
+}
+</script>
+</body>
+</html>
